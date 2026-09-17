@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mohamed Afril B — Web Developer</title>
+<meta name="description" content="Portfolio of Mohamed Afril B — B.Tech AI & Data Science student and aspiring Web Developer.">
+<meta name="theme-color" content="#081120">
+<meta property="og:title" content="Mohamed Afril B — Web Developer Portfolio">
+<meta property="og:description" content="Web Developer and AI & Data Science student building modern web and AI-powered applications.">
+<meta property="og:type" content="website">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ===== LOADER ===== -->
+<div id="loader" aria-hidden="true">
+  <div class="loader-mark">MA</div>
+  <div class="loader-bar"><span id="loaderFill"></span></div>
+</div>
+
+<!-- ===== SCROLL PROGRESS ===== -->
+<div id="scrollProgress"></div>
+
+<!-- ===== NAV ===== -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="brand">Afril<span class="dot">.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#activities">Activities</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <a href="assets/Rezume.pdf" class="btn btn-ghost" download>Resume</a>
+      <button id="navToggle" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== BACKGROUND ===== -->
+<div class="bg-layer" aria-hidden="true">
+  <div class="grid-overlay"></div>
+  <div class="glow glow-1"></div>
+  <div class="glow glow-2"></div>
+  <canvas id="particles"></canvas>
+</div>
+
+<main>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <div class="hero-text reveal">
+        <p class="eyebrow">Web Developer · AI & Data Science Student</p>
+        <h1>Mohamed Afril <span class="last">B</span></h1>
+        <p class="hero-role">I build <span id="typedRole" class="typed-role"></span><span class="cursor">|</span></p>
+        <p class="hero-desc">B.Tech Artificial Intelligence & Data Science student focused on web development, Python, and practical AI. I enjoy turning ideas into clean, useful, and user-focused applications.</p>
+        <div class="hero-cta">
+          <a href="assets/resume.pdf" class="btn btn-primary" download>Download Resume</a>
+          <a href="#projects" class="btn btn-outline">View Projects</a>
+          <a href="#contact" class="btn btn-text">Contact Me →</a>
+        </div>
+        <div class="hero-socials">
+          <a href="https://github.com/mohamed-afril" target="_blank" rel="noopener" aria-label="GitHub">GitHub</a>
+          <a href="https://www.linkedin.com/in/afril2007" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+          <a href="mailto:afrilmohamed5@gmail.com" aria-label="Email">Email</a>
+        </div>
+      </div>
+
+      <!-- Profile image removed intentionally. -->
+      <div class="hero-code-card glass-card reveal">
+        <div class="code-window-head">
+          <span></span><span></span><span></span>
+        </div>
+        <pre><code><span class="code-key">const</span> developer = {
+  name: <span class="code-string">"Mohamed Afril B"</span>,
+  role: <span class="code-string">"Web Developer"</span>,
+  degree: <span class="code-string">"B.Tech AI & DS"</span>,
+  focus: [<span class="code-string">"Build"</span>, <span class="code-string">"Learn"</span>, <span class="code-string">"Innovate"</span>]
+};</code></pre>
+        <div class="hero-code-note"><span class="pulse-dot"></span> Currently pursuing B.Tech · 2024–2028</div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-cue" aria-label="Scroll to about section"><span></span></a>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section">
+    <div class="section-head reveal">
+      <p class="eyebrow">About</p>
+      <h2>Building practical products from ideas.</h2>
+    </div>
+
+    <div class="about-grid">
+      <div class="glass-card about-card reveal">
+        <p>I'm Mohamed Afril B, a B.Tech Artificial Intelligence & Data Science student at Dhanalakshmi Srinivasan University. My primary interest is web development, with hands-on experience in HTML, CSS, JavaScript, Python, FastAPI, MySQL, React, Next.js, and Supabase.</p>
+        <p>I enjoy building complete applications and combining web technologies with AI where it solves a real problem. My projects include a college academic resource portal and an AI-powered crop management system.</p>
+        <p>I'm currently looking for an entry-level Web Developer opportunity where I can learn from real-world projects and contribute with practical development skills.</p>
+      </div>
+
+      <div class="stats-grid reveal">
+        <div class="glass-card stat-card">
+          <span class="stat-num" data-count="2">0</span>
+          <span class="stat-label">Major Projects</span>
+        </div>
+        <div class="glass-card stat-card">
+          <span class="stat-num" data-count="8">0</span>
+          <span class="stat-label">Certificates</span>
+        </div>
+        <div class="glass-card stat-card">
+          <span class="stat-num" data-count="2">0</span>
+          <span class="stat-label">Hackathons</span>
+        </div>
+        <div class="glass-card stat-card">
+          <span class="stat-num" data-count="2">0</span>
+          <span class="stat-label">Languages</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills" class="section">
+    <div class="section-head reveal">
+      <p class="eyebrow">Skills</p>
+      <h2>Technologies and tools I work with.</h2>
+    </div>
+
+    <div class="skills-grid">
+      <div class="glass-card skill-group reveal">
+        <h3>Programming</h3>
+        <ul class="skill-list">
+          <li><span>Python</span><div class="bar"><i style="--w:85%"></i></div></li>
+          <li><span>JavaScript</span><div class="bar"><i style="--w:75%"></i></div></li>
+          <li><span>HTML</span><div class="bar"><i style="--w:90%"></i></div></li>
+          <li><span>CSS</span><div class="bar"><i style="--w:88%"></i></div></li>
+        </ul>
+      </div>
+
+      <div class="glass-card skill-group reveal">
+        <h3>Frontend</h3>
+        <ul class="skill-list">
+          <li><span>HTML / CSS</span><div class="bar"><i style="--w:90%"></i></div></li>
+          <li><span>JavaScript</span><div class="bar"><i style="--w:75%"></i></div></li>
+          <li><span>React</span><div class="bar"><i style="--w:65%"></i></div></li>
+          <li><span>Next.js</span><div class="bar"><i style="--w:65%"></i></div></li>
+        </ul>
+      </div>
+
+      <div class="glass-card skill-group reveal">
+        <h3>Backend & Database</h3>
+        <ul class="skill-list">
+          <li><span>Python / FastAPI</span><div class="bar"><i style="--w:80%"></i></div></li>
+          <li><span>MySQL</span><div class="bar"><i style="--w:75%"></i></div></li>
+          <li><span>Supabase</span><div class="bar"><i style="--w:65%"></i></div></li>
+          <li><span>Authentication</span><div class="bar"><i style="--w:70%"></i></div></li>
+        </ul>
+      </div>
+
+      <div class="glass-card skill-group reveal">
+        <h3>AI & Tools</h3>
+        <ul class="skill-list">
+          <li><span>Google Gemini</span><div class="bar"><i style="--w:75%"></i></div></li>
+          <li><span>OpenCV</span><div class="bar"><i style="--w:70%"></i></div></li>
+          <li><span>GitHub</span><div class="bar"><i style="--w:80%"></i></div></li>
+          <li><span>VS Code / Vercel</span><div class="bar"><i style="--w:75%"></i></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section">
+    <div class="section-head reveal">
+      <p class="eyebrow">Projects</p>
+      <h2>Things I've built.</h2>
+    </div>
+
+    <div class="projects-grid">
+      <article class="glass-card project-card reveal">
+        <div class="project-top">
+          <span class="project-tag">Full-Stack · In Development</span>
+        </div>
+        <h3>College Academic Resource & Notes Management Portal</h3>
+        <p>A role-based college web application for Admin, Staff, and Students. Admin manages academic structures and allocations, Staff manages assigned resources, and Students access their subjects and learning materials.</p>
+        <p class="project-extra">Includes authentication, role-based access, Supabase RLS, private storage, semester-aware allocation history, notifications, personal notes, and a private whiteboard.</p>
+        <div class="tech-row">
+          <span>Next.js</span><span>React</span><span>Supabase</span><span>PostgreSQL</span>
+        </div>
+        <div class="project-actions">
+          <a href="https://github.com/mohamed-afril" target="_blank" rel="noopener" class="btn btn-primary">View Code ↗</a>
+        </div>
+      </article>
+
+      <article class="glass-card project-card reveal">
+        <div class="project-top">
+          <span class="project-tag">AI-Powered · Completed</span>
+        </div>
+        <h3>Crop Management System</h3>
+        <p>An AI-powered crop management system that analyzes crop images and provides recommendations for producing crops at large scale with minimum investment using an organic approach.</p>
+        <p class="project-extra">Built as a complete project with image processing, AI analysis, a web interface, backend logic, and database integration.</p>
+        <div class="tech-row">
+          <span>Python</span><span>HTML</span><span>CSS</span><span>Gemini</span><span>MySQL</span><span>OpenCV</span>
+        </div>
+        <div class="project-actions">
+          <a href="https://github.com/mohamed-afril" target="_blank" rel="noopener" class="btn btn-primary">GitHub ↗</a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== EDUCATION ===== -->
+  <section id="education" class="section">
+    <div class="section-head reveal">
+      <p class="eyebrow">Education</p>
+      <h2>My academic background.</h2>
+    </div>
+
+    <div class="education-list">
+      <div class="glass-card education-card reveal">
+        <div>
+          <span class="timeline-date">2024 – 2028</span>
+          <h3>Dhanalakshmi Srinivasan University</h3>
+          <p>B.Tech in Artificial Intelligence & Data Science</p>
+        </div>
+        <strong>CGPA: 8.80 / 10</strong>
+      </div>
+
+      <div class="glass-card education-card reveal">
+        <div>
+          <span class="timeline-date">Higher Secondary</span>
+          <h3>Ideal Matric Hr. Sec. School</h3>
+          <p>Higher Secondary Education</p>
+        </div>
+        <strong>78.34%</strong>
+      </div>
+
+      <div class="glass-card education-card reveal">
+        <div>
+          <span class="timeline-date">Secondary</span>
+          <h3>Ideal Matric Hr. Sec. School</h3>
+          <p>Secondary Education</p>
+        </div>
+        <strong>77.80%</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATES ===== -->
+  <section id="certificates" class="section">
+    <div class="section-head reveal">
+      <p class="eyebrow">Certificates</p>
+      <h2>Learning, documented — without certificate images.</h2>
+      <p class="section-subtitle">A clean text-based record of courses, workshops, and job simulations I completed.</p>
+    </div>
+
+    <div class="cert-list">
+      <article class="glass-card cert-text-card reveal">
+        <div class="cert-icon">AI</div>
+        <div class="cert-info">
+          <h4>Basics of Artificial Intelligence</h4>
+          <span>UniAthena in partnership with Cambridge International Qualifications, UK · April 2026</span>
+          <p>Completed a course covering the basics of Artificial Intelligence.</p>
+        </div>
+      </article>
+
+      <article class="glass-card cert-text-card reveal">
+        <div class="cert-icon">CC</div>
+        <div class="cert-info">
+          <h4>Claude Code in Action</h4>
+          <span>Anthropic · March 2026</span>
+          <p>Completed the Claude Code in Action course.</p>
+        </div>
+      </article>
+
+      <article class="glass-card cert-text-card reveal">
+        <div class="cert-icon">DA</div>
+        <div class="cert-info">
+          <h4>Data Analytics Job Simulation</h4>
+          <span>Deloitte / Forage · March 2026</span>
+          <p>Completed practical tasks in data analysis and forensic technology.</p>
+        </div>
+      </article>
+
+      <article class="glass-card cert-text-card reveal">
+        <div class="cert-icon">PY</div>
+        <div class="cert-info">
+          <h4>30 Days Python Micro Course</h4>
+          <span>SkillCourse · April 2026</span>
+          <p>Completed a 30-day Python micro course.</p>
+        </div>
+      </article>
+
+      <article class="glass-card cert-text-card reveal">
+        <div class="cert-icon">AI</div>
+        <div class="cert-info">
+          <h4>AI Tools & ChatGPT Workshop</h4>
+          <span>be10x · June 2026</span>
+          <p>Completed an AI tools and ChatGPT workshop covering practical AI use cases.</p>
+        </div>
+      </article>
+
+      <article class="glass-card cert-text-card reveal">
+        <div class="cert-icon">GA</div>
+        <div class="cert-info">
+          <h4>GenAI Powered Data Analytics Job Simulation</h4>
+          <span>TATA / Forage · June 2026</span>
+          <p>Completed practical tasks in exploratory data analysis and risk profiling, predicting delinquency with AI, business reporting and data storytelling, and an AI-driven collections strategy.</p>
+        </div>
+      </article>
+
+      <article class="glass-card cert-text-card reveal">
+        <div class="cert-icon">AI</div>
+        <div class="cert-info">
+          <h4>AI in Action Job Simulation</h4>
+          <span>VISTA / Forage · June 2026</span>
+          <p>Completed practical tasks in prompt and contextual engineering and applying prompt skills to automate a professional workflow.</p>
+        </div>
+      </article>
+
+      <article class="glass-card cert-text-card reveal">
+        <div class="cert-icon">IP</div>
+        <div class="cert-info">
+          <h4>Ignite Bootcamp – Idea to Plan</h4>
+          <span>Wadhwani Foundation · May 2026</span>
+          <p>Completed 18 hours of training covering ideation, prototyping, business modeling, and financial planning.</p>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== ACTIVITIES ===== -->
+  <section id="activities" class="section">
+    <div class="section-head reveal">
+      <p class="eyebrow">Hackathons & Activities</p>
+      <h2>Learning beyond the classroom.</h2>
+    </div>
+
+    <div class="activity-grid">
+      <div class="glass-card activity-card reveal"><span class="activity-number">01</span><h3>H2S Hackathon</h3><p>Participated in H2S Hackathon.</p></div>
+      <div class="glass-card activity-card reveal"><span class="activity-number">02</span><h3>KRONE Hackathon</h3><p>Participated in KRONE Hackathon.</p></div>
+      <div class="glass-card activity-card reveal"><span class="activity-number">03</span><h3>Web Development Workshop</h3><p>Participated in a Web Development Workshop.</p></div>
+      <div class="glass-card activity-card reveal"><span class="activity-number">04</span><h3>AI Tools Workshop</h3><p>Participated in an AI Tools Workshop.</p></div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="section">
+    <div class="section-head reveal">
+      <p class="eyebrow">What I Can Build</p>
+      <h2>Simple, useful web experiences.</h2>
+    </div>
+    <div class="services-grid">
+      <div class="glass-card service-card reveal"><h3>Portfolio Websites</h3><p>Modern responsive portfolios for students, developers, creators, and professionals.</p></div>
+      <div class="glass-card service-card reveal"><h3>Frontend Development</h3><p>Clean HTML, CSS, and JavaScript interfaces with responsive layouts and polished interactions.</p></div>
+      <div class="glass-card service-card reveal"><h3>AI-Powered Web Apps</h3><p>Web applications that connect practical workflows with AI capabilities.</p></div>
+      <div class="glass-card service-card reveal"><h3>College & Student Systems</h3><p>Role-based academic applications for managing resources, users, and learning workflows.</p></div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section">
+    <div class="section-head reveal">
+      <p class="eyebrow">Contact</p>
+      <h2>Let's build something.</h2>
+    </div>
+
+    <div class="contact-grid">
+      <form class="glass-card contact-form reveal" id="contactForm" action="https://formsubmit.co/ajax/afrilmohamed5@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="New message from portfolio site">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <div class="form-row"><label for="cf-name">Name</label><input id="cf-name" name="name" type="text" required placeholder="Your name"></div>
+        <div class="form-row"><label for="cf-email">Email</label><input id="cf-email" name="email" type="email" required placeholder="you@example.com"></div>
+        <div class="form-row"><label for="cf-subject">Subject</label><input id="cf-subject" name="subject" type="text" required placeholder="What's this about?"></div>
+        <div class="form-row"><label for="cf-message">Message</label><textarea id="cf-message" name="message" rows="5" required placeholder="Tell me a bit more..."></textarea></div>
+        <button type="submit" class="btn btn-primary full">Send Message</button>
+        <p class="form-note" id="formNote"></p>
+      </form>
+
+      <div class="contact-side reveal">
+        <div class="glass-card contact-info">
+          <h3>Direct contact</h3>
+          <a href="mailto:afrilmohamed5@gmail.com" class="contact-line">afrilmohamed5@gmail.com</a>
+          <a href="tel:+916374767680" class="contact-line">+91 63747 67680</a>
+          <span class="contact-line">Tamil Nadu, India</span>
+        </div>
+        <div class="glass-card contact-info">
+          <h3>Profiles</h3>
+          <a href="https://github.com/mohamed-afril" target="_blank" rel="noopener" class="contact-line">github.com/mohamed-afril</a>
+          <a href="https://www.linkedin.com/in/afril2007" target="_blank" rel="noopener" class="contact-line">linkedin.com/in/afril2007</a>
+        </div>
+        <div class="glass-card contact-info availability">
+          <span class="pulse-dot"></span> Open to entry-level opportunities
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p class="footer-quote">"Build · Learn · Innovate"</p>
+  <p class="footer-copy">© <span id="year"></span> Mohamed Afril B. All rights reserved.</p>
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">↑</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
